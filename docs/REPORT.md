@@ -1,18 +1,33 @@
 # Giving an AI a ruler: the full report
 
-*Walid Belballi, December 2026. The short version is the article on [walidbelballi.com](https://walidbelballi.com).*
+*Walid Belballi, December 2026. The short version is on [walidbelballi.com](https://walidbelballi.com).*
+
+![The real toy and three CAD models made from the same eight images](images/locomotive-3d.webp)
 
 A language model can write a CAD model from photos. It is often convincing. Can it be trusted for engineering work, where a part has to be right and not only look right?
 
-I spent about ten days on this question, with an AI agent (Claude Code) writing most of the code. This report gives everything that was tried, including what failed.
+In about ten days, with an AI agent (Claude Code) writing most of the code, I built measured-cad: an open source harness that shows the model where it is wrong. This report gives how it was built, what it brings, and everything that was tried on the way, including what failed.
+
+## The idea behind everything: a truth to check against
+
+The obvious way was to collect photos of real objects and measure them by hand. It is slow, every measurement has its own error, and the agent has to wait for a person to judge each result.
+
+I did the opposite: start from objects whose dimensions are already known. A program draws the object, Blender photographs it, the AI only sees the photos, and a program compares its answer with the original. This was in place on the fifth day, before any real photo, and it guided most decisions since.
+
+- The truth is exact, and new objects cost nothing.
+- The agent gets a number, not an opinion. It can try an idea and drop it without a person in the loop.
+- New objects that were never used for tuning show when the agent has only become good at the exam.
+
+The caliper came last, on a real toy, to check the exam itself. It gave the same ranking.
 
 ## In short
 
 1. **The model draws well and measures badly.** On objects of unknown size, Claude Opus made every one of them too narrow, by 2 to 18 %.
 2. **Asking it to check its own work changes almost nothing.** On four invented objects, 29 % of the surface was right at the first attempt, and 30 % after two reviews.
 3. **Showing it its measured errors changes a lot:** 67 % after two corrections, better on all four objects.
-4. **A newer tool does better.** Claude 3D Builds reached 99.8 % on the one invented object I gave it. When asked, it said that it had worked out the cameras and laid its model on the photos: it had built its own ruler.
-5. **Being right is not being editable.** The same tool gave a locomotive that can be lengthened with one setting, and an invented object with nothing to adjust.
+4. **It holds on a real object.** On four dimensions of a toy, measured with a caliper, the average error is 5.5 mm for Claude alone, 2.3 mm with the harness, and 1.4 mm with Claude 3D Builds, Anthropic's own tool.
+5. **3D Builds is the reference to aim for.** It reached 99.8 % on the one invented object I gave it. When asked, it said that it had worked out the cameras and laid its model on the photos: the same idea, further developed.
+6. **Being right is not being editable.** The same tool gave a locomotive that can be lengthened with one setting, and an invented object with nothing to adjust.
 
 The numbers are small: one toy, four invented objects, one or two runs each. This is a lead, not a proof.
 
@@ -105,7 +120,7 @@ The average with the harness barely changed. But look at object C: alone, it wen
 
 ## A real locomotive
 
-A toy, filmed for 14 seconds with a phone on a round board. Its true shape is unknown, so there are only two measures here: how well the outlines coincide, and the overall size found by my ruler.
+A toy, filmed for 14 seconds with a phone on a round board. Its full shape is unknown, so there are three measures here: how well the outlines coincide, the overall size found by my ruler, and four dimensions taken with a caliper.
 
 ![The locomotive seen three times](images/locomotive.jpg)
 
@@ -122,7 +137,23 @@ A toy, filmed for 14 seconds with a phone on a round board. Its true shape is un
 - Three sizes corrected the width, not the drawing.
 - Between the harness and 3D Builds, **this ruler cannot name a winner.** My own measured surface, laid on the same film, only reaches 94.7 %. Below that level, I am measuring my own error.
 
-Two doubts remain. The height is marked "uncertain" by the ruler (169 mm, against about 162 by hand). And the scale comes from the board, which measures 35 cm. 3D Builds later measured the one-euro coin in the film 5 % too large, so the scale itself needs a check with a caliper. Proportions are not affected.
+**With a caliper.** Four dimensions, measured by hand on the toy after all the models were made. The values for 3D Builds were read in its own viewer, on the model with two corrections; the others were computed from the models. Every model is brought to the same overall length, 259 mm.
+
+| In mm | Real toy | Claude alone | + measured-cad | 3D Builds |
+|---|---:|---:|---:|---:|
+| Roof, width | 107.25 | 101.0 | 105.2 | 108 |
+| Roof, length | 90.5 | 99.1 | 88.7 | 92.2 |
+| Cab, length under the roof | 79.05 | 86.2 | 78.2 | 81.62 |
+| Side, top of the tank to the underside of the frame | 56.26 | 56.4 | 51.9 | 55.7 |
+| **Average error** | | **5.5** | **2.3** | **1.4** |
+
+- Claude alone is right once and wrong by 6 to 9 mm three times.
+- The harness is within about 2 mm on the roof and the cab, and closer than 3D Builds on the length of the cab. It misses the height of the side by 4.4 mm.
+- 3D Builds is between 0.6 and 2.6 mm away, and best on average.
+
+The overall length itself was too difficult to measure with a caliper. It comes from the film.
+
+Two doubts remain. The height is marked "uncertain" by the ruler (169 mm, against about 162 by hand). And the scale comes from the board, which measures 35 cm. 3D Builds later measured the one-euro coin in the film 5 % too large, and its four caliper dimensions are on average 1 % too large, so the scale is probably right within one or two per cent. Proportions are not affected.
 
 **Filming, in practice.** With five to eight widely spaced photos, the camera positions could not be found. With a film, every image was placed. A coin is too small to give the scale: the same board came out at 341 mm in one film and 351 in another. And cutting the object out of the image is the fragile step; a few views had to be repaired.
 
@@ -168,7 +199,7 @@ The harness accepts any model. I only had time for one test with an open model o
 | Measured feedback beats a second look | Fairly good: 9 comparisons out of 10 with Opus on objects of unknown size; the exception is object C in the first series |
 | Three overall sizes are enough | False in general |
 | The harness helps on an object that the model knows | No, on the one example tried |
-| 3D Builds is better than this harness | Clear on one object; cannot be decided on the locomotive |
+| 3D Builds is better than this harness | Clear on one invented object; small difference on the locomotive (1.4 against 2.3 mm, four dimensions) |
 | It works with small open models | No, on the one example tried |
 | The part can be manufactured and replace the original | Not tested |
 

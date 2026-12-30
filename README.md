@@ -1,19 +1,27 @@
 # measured-cad
 
-**A ruler for the CAD models that language models write from photos.**
+**From photos to an editable CAD model, with an AI that can see its own errors.**
 
-A model like Claude can look at eight photos and write a CAD program with named, editable parts. The result looks right. Its dimensions are often wrong, and nothing says so.
+![A real toy locomotive filmed with a phone, and three CAD models made from the same eight images, turning together and then coming apart into their pieces](docs/images/locomotive-3d.webp)
 
-This repository does two things:
+A model like Claude can look at eight photos and write a CAD program with named, editable parts. The result looks right. Its dimensions are often wrong, and nothing says so. measured-cad gives it a ruler: on objects it has never seen, the share of the surface in the right place goes **from 29 % to 67 %**.
+
+This repository contains two things:
 
 - **A harness.** It lays the model's own work over the photos, measures the gaps, and shows them to it. The model corrects its program. The harness never touches the drawing.
 - **A benchmark.** Four objects drawn at random by a program, that no model can know, with their exact shape. Each attempt gets a score.
 
 It works with any model that reads images and writes Python, including one that runs on your own computer.
 
-![An invented object seen three times, with the real outline in green and the outline of the model in red](docs/images/invented-object.jpg)
+## The idea: start from objects whose shape you already know
 
-## Results
+Measuring real objects by hand is slow and never exact. So a program draws random shapes, Blender photographs them, and the AI only gets the photos. The true shape stays hidden and gives the score, point by point. No human has to say if a result looks good, so an agent can try an idea, get a number, and keep it or drop it.
+
+![The true shape of an invented object in grey, and three models of it coloured by their distance to the truth](docs/images/invented-3d.jpg)
+
+*Green: less than 1 % of the length away from the truth. Orange and red: further.*
+
+## Results on invented objects
 
 Share of the surface within 1 % of the true shape (1 % of the length, so 4 mm on 400 mm). Same first attempt in both cases, then two corrections.
 
@@ -25,14 +33,23 @@ Share of the surface within 1 % of the true shape (1 % of the length, so 4 mm on
 
 One run per object. An earlier series, with instructions in French, gave 41 % alone and 63 % with the harness.
 
-| Others, object D only | Correct surface |
-|---|---:|
-| Claude 3D Builds, first attempt, used by hand | **99.8 %** |
-| Qwen2.5-VL 7B, on a Mac mini with 16 GB | no valid program in 3 attempts |
+## Results on a real object
 
-So this harness is not the state of the art: Anthropic's own 3D Builds does much better on the object we tried. It is small, open, and you can see everything it does. **Can you beat 67 %?**
+Four dimensions of the toy, measured with a caliper after the models were made. Every model is brought to the same length, 259 mm.
 
-The [full report](docs/REPORT.md) tells the whole story, with the attempts that failed.
+| In mm | Real toy | Claude alone | + measured-cad | 3D Builds |
+|---|---:|---:|---:|---:|
+| Roof, width | 107.25 | 101.0 | 105.2 | 108 |
+| Roof, length | 90.5 | 99.1 | 88.7 | 92.2 |
+| Cab, length under the roof | 79.05 | 86.2 | 78.2 | 81.62 |
+| Side, top of the tank to the underside of the frame | 56.26 | 56.4 | 51.9 | 55.7 |
+| **Average error** | | **5.5** | **2.3** | **1.4** |
+
+3D Builds is Anthropic's own tool, released in December 2026. It is the reference to aim for: 99.8 % on object D, where this harness reaches 82 %. On the locomotive the two are close. Between the first column and the second, you see what a simple ruler brings to a strong model. Between the second and the third, what is left to build, in the open.
+
+A small open model, Qwen2.5-VL 7B on a Mac mini with 16 GB, did not write a valid program in 3 attempts on object D. Larger ones have not been tried.
+
+**The score to beat is 67 %.** The [full report](docs/REPORT.md) has every attempt, including those that failed.
 
 ## Try it
 
@@ -89,7 +106,7 @@ measured-cad check objects/object-d my-model.step        # laid on the photos, w
 - Keep the best round instead of the last one: on objects A and C, the second correction did a little harm.
 - After the last round, let a plain optimiser adjust the numbers in `PARAMS`.
 - Zoom on the worst area instead of showing everything.
-- More objects, harder photos, and real parts measured with a caliper.
+- More objects, harder photos, and more real parts measured with a caliper.
 - Score something else than accuracy: can the model still be edited?
 
 Issues and pull requests are welcome. If you publish a score, please give all four objects and every run, not only the best.
