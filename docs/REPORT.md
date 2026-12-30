@@ -1,8 +1,10 @@
 # Giving an AI a ruler: the full report
 
-*Walid Belballi, December 2026. The short version is on [walidbelballi.com](https://walidbelballi.com).*
+*Walid Belballi, December 2026. The short version is on [walidbelballi.com](https://walidbelballi.com/articles/first-i-built-the-ruler).*
 
 ![The real toy and three CAD models made from the same eight images](images/locomotive-3d.webp)
+
+*The number is the average error on four dimensions, checked with a caliper. Red: the outline is off by more than about 2 mm. The couplers are not compared, because they are badly cut out of the film. Spills of the cut-out onto the table are removed.*
 
 A language model can write a CAD model from photos. It is often convincing. Can it be trusted for engineering work, where a part has to be right and not only look right?
 
