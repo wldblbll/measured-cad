@@ -1,6 +1,6 @@
 # Giving an AI a ruler: the full report
 
-*Walid Belballi, December 2026. The short version is on [walidbelballi.com](https://walidbelballi.com/articles/first-i-built-the-ruler).*
+*Walid Belballi, December 2026. The short version is on [walidbelballi.com](https://walidbelballi.com/articles/can-you-trust-ai-cad).*
 
 ![The real toy and three CAD models made from the same eight images](images/locomotive-3d.webp)
 

@@ -4,7 +4,7 @@
 
 ![A real toy locomotive filmed with a phone, and three CAD models made from the same eight images, turning together and then coming apart into their pieces](docs/images/locomotive-3d.webp)
 
-*Average error on four dimensions, checked with a caliper. Red: the outline is off by more than about 2 mm (couplers not compared). The story: [First, I built the ruler](https://walidbelballi.com/articles/first-i-built-the-ruler).*
+*Average error on four dimensions, checked with a caliper. Red: the outline is off by more than about 2 mm (couplers not compared). The story: [Can you trust a CAD model drawn by AI?](https://walidbelballi.com/articles/can-you-trust-ai-cad).*
 
 A model like Claude can look at eight photos and write a CAD program with named, editable parts. The result looks right. Its dimensions are often wrong, and nothing says so. measured-cad gives it a ruler: on objects it has never seen, the share of the surface in the right place goes **from 29 % to 67 %**.
 
