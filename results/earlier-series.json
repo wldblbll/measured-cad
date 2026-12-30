@@ -1,0 +1,9 @@
+{
+ "note": "First series, December 27, 2026. Same method and same objects, but the instructions were in French and the reference measurement of the shape was an earlier version. Programs not included. Correct surface, in %.",
+ "claude-opus-5-6": {
+  "object-a": {"first": 17.7, "alone-2": 21.0, "three-sizes-2": 38.4, "harness-2": 40.7},
+  "object-b": {"first": 27.2, "alone-2": 38.6, "three-sizes-2": 41.1, "harness-2": 70.8},
+  "object-c": {"first": 56.0, "alone-2": 67.0, "three-sizes-2": 32.7, "harness-2": 59.3},
+  "object-d": {"first": 35.6, "alone-2": 35.9, "three-sizes-2": 47.8, "harness-2": 79.7}
+ }
+}

@@ -1,0 +1,37 @@
+[
+ {
+  "round": "first",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 109,
+  "parts": 5
+ },
+ {
+  "round": "alone-1",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 129,
+  "parts": 5
+ },
+ {
+  "round": "alone-2",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 109,
+  "parts": 5
+ },
+ {
+  "round": "harness-1",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 104,
+  "parts": 5
+ },
+ {
+  "round": "harness-2",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 88,
+  "parts": 5
+ }
+]

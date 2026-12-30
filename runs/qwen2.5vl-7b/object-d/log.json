@@ -1,0 +1,23 @@
+[
+ {
+  "round": "first",
+  "attempt": 1,
+  "model": "openai:qwen2.5vl:7b",
+  "seconds": 354,
+  "error": "import refused: ['cadquery.operator.brep_boolean']"
+ },
+ {
+  "round": "first",
+  "attempt": 2,
+  "model": "openai:qwen2.5vl:7b",
+  "seconds": 73,
+  "error": "closing parenthesis '}' does not match opening parenthesis '(' on line 45 (<unknown>, line 48)"
+ },
+ {
+  "round": "first",
+  "attempt": 3,
+  "model": "openai:qwen2.5vl:7b",
+  "seconds": 74,
+  "error": "AttributeError: 'Workplane' object has no attribute 'translated'. Did you mean: 'translate'?"
+ }
+]

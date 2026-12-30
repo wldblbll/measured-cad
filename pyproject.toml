@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "measured-cad"
+version = "0.1.0"
+description = "Show a language model the measured errors of the CAD model it wrote, and score the result against the true shape."
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = { text = "Apache-2.0" }
+dependencies = [
+  "cadquery>=2.4",
+  "embreex",
+  "numpy",
+  "opencv-python-headless",
+  "rtree",
+  "scikit-image",
+  "scipy",
+  "trimesh>=4",
+]
+
+[project.optional-dependencies]
+colmap = ["pycolmap"]
+test = ["pytest"]
+
+[project.scripts]
+measured-cad = "measured_cad.cli:main"
+
+[tool.setuptools]
+packages = ["measured_cad"]

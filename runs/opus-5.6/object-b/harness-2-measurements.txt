@@ -1,0 +1,28 @@
+Measured extent / yours: X -197 to 203 (UNCERTAIN, rely on the photos) / -200 to 200; Y -139 to 135 / -138 to 138; Z -0 to 279 / -0 to 278.
+Sections: for each X, the highest point, then the extent in Y at three heights. Each cell: measured / yours.
+X | Z of the top | Y at Z=55 | Y at Z=111 | Y at Z=167
+-189 | 108 / 107 | -71 to 116 / -74 to 114 | 8 to 30 / - to - | - to - / - to -
+-168 | 230 / 232 | -84 to 122 / -84 to 118 | -79 to 119 / -79 to 113 | - to - / - to -
+-147 | 260 / 260 | -85 to 114 / -85 to 114 | -85 to 116 / -83 to 112 | -17 to 33 / -9 to 27
+-125 | 272 / 272 | -82 to 107 / -81 to 107 | -80 to 106 / -80 to 105 | -56 to 80 / -52 to 77
+-104 | 278 / 277 | -76 to 100 / -76 to 100 | -72 to 99 / -75 to 99 | -56 to 70 / -55 to 77
+-83 | 278 / 276 | -70 to 94 / -71 to 94 | -68 to 95 / -71 to 93 | -54 to 71 / -49 to 72
+-61 | 270 / 269 | -67 to 89 / -69 to 91 | -66 to 87 / -67 to 89 | -49 to 67 / -46 to 68
+-40 | 245 / 253 | -70 to 89 / -67 to 88 | -65 to 78 / -66 to 87 | -41 to 60 / -42 to 62
+-18 | 174 / 167 | -75 to 88 / -65 to 85 | -66 to 88 / -65 to 84 | -24 to 47 / -23 to 42
+3 | 151 / 151 | -61 to 99 / -61 to 81 | -67 to 89 / -60 to 79 | - to - / - to -
+24 | 138 / 134 | -61 to 128 / -59 to 136 | -67 to 93 / -55 to 72 | - to - / - to -
+46 | 143 / 136 | -71 to 136 / -65 to 138 | -71 to 90 / -59 to 76 | - to - / - to -
+67 | 144 / 146 | -73 to 135 / -73 to 132 | -135 to 93 / -70 to 87 | - to - / - to -
+88 | 154 / 156 | -78 to 99 / -82 to 97 | -140 to 97 / -138 to 95 | - to - / - to -
+110 | 157 / 159 | -91 to 98 / -86 to 100 | -140 to 97 / -138 to 98 | - to - / - to -
+131 | 149 / 152 | -88 to 96 / -84 to 98 | -81 to 95 / -134 to 95 | - to - / - to -
+153 | 139 / 140 | -79 to 90 / -78 to 92 | -70 to 88 / -72 to 87 | - to - / - to -
+174 | 126 / 123 | -56 to 78 / -64 to 81 | -46 to 75 / -52 to 68 | - to - / - to -
+195 | 112 / 98 | 5 to 53 / -30 to 50 | 24 to 40 / - to - | - to - / - to -
+Average move that would bring each part closer to the real surface:
+- body: dX -0, dY -0, dZ +0 (median distance to the real surface 2)
+- ring_handle: dX -0, dY -0, dZ +0 (median distance to the real surface 1)
+- cone: dX +0, dY -1, dZ +0 (median distance to the real surface 2)
+- side_peg: dX +0, dY +0, dZ +0 (median distance to the real surface 3)
+- fin: dX -0, dY -0, dZ -0 (median distance to the real surface 3)

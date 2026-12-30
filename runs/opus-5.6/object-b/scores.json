@@ -1,0 +1,32 @@
+{
+ "first": {
+  "correct_surface": 27.64894816251368,
+  "average_gap": 2.503194497775042,
+  "width_error": -11.988094465376719,
+  "height_error": -12.005794498601485
+ },
+ "alone-1": {
+  "correct_surface": 27.540280597040457,
+  "average_gap": 2.534954452613793,
+  "width_error": -12.37253611593534,
+  "height_error": -11.695280801404307
+ },
+ "alone-2": {
+  "correct_surface": 27.642359451083692,
+  "average_gap": 2.531226782042754,
+  "width_error": -12.3262280036195,
+  "height_error": -9.01544851906424
+ },
+ "harness-1": {
+  "correct_surface": 67.565497576901,
+  "average_gap": 0.8901426313004023,
+  "width_error": -2.5562954476991973,
+  "height_error": -2.5200053977048276
+ },
+ "harness-2": {
+  "correct_surface": 76.31960780553908,
+  "average_gap": 0.6813616071001767,
+  "width_error": -2.7091938163304796,
+  "height_error": -2.2817406152749964
+ }
+}

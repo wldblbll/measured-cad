@@ -1,0 +1,27 @@
+Measured extent / yours: X -197 to 196 / -200 to 200; Y -131 to 132 / -134 to 134; Z 0 to 248 / 0 to 236.
+Sections: for each X, the highest point, then the extent in Y at three heights. Each cell: measured / yours.
+X | Z of the top | Y at Z=50 | Y at Z=99 | Y at Z=149
+-190 | 129 / 126 | -77 to 77 / -85 to 86 | -70 to 72 / -79 to 78 | - to - / - to -
+-169 | 135 / 129 | -85 to 82 / -88 to 88 | -79 to 81 / -82 to 82 | - to - / - to -
+-148 | 199 / 171 | -81 to 79 / -86 to 86 | -77 to 75 / -80 to 80 | -12 to 14 / -9 to 9
+-127 | 219 / 196 | -76 to 76 / -83 to 83 | -77 to 76 / -76 to 75 | - to - / - to -
+-106 | 228 / 206 | -73 to 73 / -72 to 72 | -77 to 77 / -63 to 63 | - to - / - to -
+-85 | 228 / 208 | -74 to 74 / -77 to 77 | -78 to 87 / -74 to 73 | - to - / - to -
+-64 | 223 / 203 | -76 to 77 / -82 to 82 | -86 to 91 / -84 to 84 | -31 to 35 / - to -
+-43 | 208 / 188 | -78 to 81 / -85 to 85 | -83 to 84 / -87 to 87 | -46 to 62 / -9 to 10
+-22 | 156 / 137 | -83 to 84 / -86 to 86 | -89 to 93 / -87 to 87 | -38 to 58 / - to -
+-1 | 144 / 127 | -86 to 88 / -129 to 129 | -131 to 133 / -84 to 84 | - to - / - to -
+20 | 134 / 119 | -87 to 88 / -85 to 85 | -132 to 133 / -74 to 74 | - to - / - to -
+41 | 130 / 113 | -86 to 87 / -82 to 82 | -91 to 109 / -63 to 63 | - to - / - to -
+62 | 133 / 129 | -79 to 80 / -77 to 77 | -109 to 84 / -58 to 58 | - to - / - to -
+83 | 210 / 229 | -67 to 69 / -70 to 71 | -73 to 78 / -58 to 57 | -31 to 28 / -28 to 28
+104 | 247 / 236 | -60 to 63 / -64 to 64 | -69 to 72 / -57 to 57 | -30 to 32 / -28 to 28
+125 | 247 / 236 | -60 to 59 / -75 to 75 | -72 to 65 / -74 to 74 | -26 to 37 / -27 to 27
+146 | 153 / 148 | -62 to 63 / -77 to 76 | -75 to 68 / -76 to 76 | -30 to 27 / -41 to 40
+167 | 160 / 152 | -72 to 71 / -77 to 76 | -80 to 77 / -77 to 77 | -58 to 61 / -54 to 54
+188 | 160 / 152 | -78 to 78 / -76 to 76 | -78 to 78 / -76 to 76 | -69 to 69 / -51 to 52
+Average move that would bring each part closer to the real surface:
+- body: dX +0, dY -0, dZ +1 (median distance to the real surface 6)
+- cross_bar: dX +0, dY -0, dZ +4 (median distance to the real surface 8)
+- ring_handle: dX -0, dY +0, dZ +2 (median distance to the real surface 5)
+- blue_block: dX +0, dY +0, dZ -0 (median distance to the real surface 2)

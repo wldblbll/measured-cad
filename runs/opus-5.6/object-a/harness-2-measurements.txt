@@ -1,0 +1,29 @@
+Measured extent / yours: X -197 to 182 / -200 to 200; Y -191 to 191 / -198 to 198; Z -0 to 200 / -0 to 195.
+Sections: for each X, the highest point, then the extent in Y at three heights. Each cell: measured / yours.
+X | Z of the top | Y at Z=40 | Y at Z=80 | Y at Z=120
+-189 | 153 / 148 | - to - / -65 to 65 | -58 to 59 / -70 to 70 | -58 to 69 / -65 to 65
+-169 | 160 / 157 | -62 to 65 / -80 to 81 | -83 to 84 / -84 to 84 | -81 to 83 / -80 to 80
+-149 | 158 / 166 | -77 to 77 / -83 to 83 | -81 to 81 / -85 to 85 | -78 to 78 / -81 to 81
+-128 | 192 / 189 | -81 to 82 / -85 to 85 | -83 to 83 / -87 to 87 | -79 to 78 / -78 to 78
+-108 | 199 / 195 | -85 to 87 / -89 to 89 | -88 to 89 / -91 to 91 | -81 to 82 / -81 to 81
+-88 | 196 / 191 | -90 to 89 / -95 to 95 | -94 to 96 / -98 to 98 | -88 to 90 / -93 to 92
+-68 | 180 / 170 | -91 to 91 / -101 to 102 | -107 to 101 / -196 to 195 | -96 to 97 / -103 to 104
+-48 | 184 / 179 | -95 to 96 / -108 to 108 | -113 to 112 / -191 to 193 | -103 to 103 / -111 to 111
+-27 | 176 / 173 | -95 to 96 / -107 to 106 | -141 to 139 / -167 to 168 | -108 to 107 / -109 to 110
+-7 | 146 / 146 | -84 to 83 / -94 to 93 | -128 to 128 / -132 to 132 | -105 to 99 / -89 to 89
+13 | 127 / 124 | -62 to 63 / -75 to 75 | -118 to 118 / -85 to 82 | -45 to 51 / -49 to 48
+33 | 128 / 120 | -58 to 60 / -65 to 65 | -114 to 115 / -69 to 69 | -52 to 69 / -32 to 32
+53 | 140 / 135 | -54 to 56 / -61 to 61 | -111 to 112 / -68 to 68 | -78 to 83 / -57 to 58
+74 | 159 / 154 | -52 to 54 / -61 to 61 | -118 to 120 / -123 to 123 | -116 to 119 / -66 to 67
+94 | 174 / 168 | -50 to 52 / -62 to 62 | -112 to 112 / -123 to 123 | -101 to 94 / -72 to 72
+114 | 178 / 173 | -50 to 51 / -65 to 65 | -71 to 69 / -78 to 78 | -75 to 76 / -75 to 75
+134 | 168 / 167 | -45 to 45 / -66 to 66 | -67 to 67 / -78 to 78 | -71 to 70 / -75 to 75
+154 | 149 / 152 | - to - / -66 to 66 | -68 to 68 / -76 to 76 | -68 to 68 / -70 to 71
+175 | 126 / 129 | - to - / -57 to 59 | -68 to 69 / -68 to 69 | -40 to 33 / -50 to 51
+Average move that would bring each part closer to the real surface:
+- body: dX -0, dY +0, dZ +2 (median distance to the real surface 6)
+- dome: dX +0, dY +0, dZ +0 (median distance to the real surface 3)
+- cylinder_left: dX -0, dY +0, dZ +3 (median distance to the real surface 6)
+- cylinder_right: dX -0, dY +0, dZ +1 (median distance to the real surface 5)
+- wing_left: dX +0, dY -0, dZ +3 (median distance to the real surface 7)
+- wing_right: dX +0, dY +0, dZ +2 (median distance to the real surface 7)

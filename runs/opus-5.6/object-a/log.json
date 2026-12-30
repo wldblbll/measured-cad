@@ -1,0 +1,44 @@
+[
+ {
+  "round": "first",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 106,
+  "error": "name refused: __name__"
+ },
+ {
+  "round": "first",
+  "attempt": 2,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 26,
+  "parts": 6
+ },
+ {
+  "round": "alone-1",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 78,
+  "parts": 6
+ },
+ {
+  "round": "alone-2",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 101,
+  "parts": 6
+ },
+ {
+  "round": "harness-1",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 98,
+  "parts": 6
+ },
+ {
+  "round": "harness-2",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 139,
+  "parts": 6
+ }
+]

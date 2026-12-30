@@ -1,0 +1,44 @@
+[
+ {
+  "round": "first",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 132,
+  "error": "the program ran for more than 600 s"
+ },
+ {
+  "round": "first",
+  "attempt": 2,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 53,
+  "parts": 4
+ },
+ {
+  "round": "alone-1",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 126,
+  "parts": 4
+ },
+ {
+  "round": "alone-2",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 106,
+  "parts": 4
+ },
+ {
+  "round": "harness-1",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 79,
+  "parts": 4
+ },
+ {
+  "round": "harness-2",
+  "attempt": 1,
+  "model": "claude-cli:claude-opus-5-6",
+  "seconds": 65,
+  "parts": 4
+ }
+]
